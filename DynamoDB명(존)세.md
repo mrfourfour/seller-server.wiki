@@ -1,1 +1,2 @@
-자료형 다들 아시죠?
+*()안에 알파벳이 데이터타입. S(String) N(Number) B(Binary) M(Map) L(List)
+
