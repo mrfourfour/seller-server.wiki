@@ -33,8 +33,7 @@ ex) LSI('seller_index')-> Query('seller_id =: seller")
 > ### 주문관리
 
 ### `/api/ticket/{product_id}`  - 해당 판매자에게 들어온 주문만 출력(상품별로)
-### `/api/ticket/`
-
+### `/api/ticket/{productName}`
 ### `/api/ticket/{user}`
 <hr>
 
