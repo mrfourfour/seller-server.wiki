@@ -15,6 +15,11 @@
 * **seller_id(S)** - 판매자ID
 * **price(N)** - 가격
 * **area(S)** - 지역
+
+> ### 주문관리
+
+### `/api/ticket/status` - QR코드승인
+
 <hr>
 
 ## GET
@@ -28,9 +33,9 @@ ex) LSI('seller_index')-> Query('seller_id =: seller")
 > ### 주문관리
 
 ### `/api/ticket/{product_id}`  - 해당 판매자에게 들어온 주문만 출력(상품별로)
-### /api/ticket/
-### /api/ticket/{status}
-### /api/ticket/{user} 
+### `/api/ticket/`
+
+### `/api/ticket/{user}`
 <hr>
 
 > ### 리뷰관리
