@@ -1,8 +1,7 @@
 ## **POST**
 
 ### 상품관리
-
-### /api/prduct/save 
+> ## **/api/prduct/save** 
 * **PK(S)** - "Product"
 * **id(S)** - UUID
 * **name(S)** - "상품이름"
@@ -22,9 +21,10 @@
 
 ### 상품관리
 
-### /api/prduct/{seller} 판매자ID별로 상품 정렬(로그인 시)
-### /api/prduct/{category}/{sub_category} 카테고리별 정렬
+* **/api/prduct/{seller}**  판매자ID별로 상품 정렬(로그인 시)
+* **/api/prduct/{category}/{sub_category}**  카테고리별 정렬
 <hr>
+
 ### 주문관리
 
 ### /api/ticket/{seller}
