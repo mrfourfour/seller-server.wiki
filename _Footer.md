@@ -1,7 +1,6 @@
 ## **POST**
 
 ### 상품관리
-<hr>
 
 ### /api/prduct/save 
 * **PK(S)** - "Product"
@@ -17,22 +16,21 @@
 * **seller_id(S)** - 판매자ID
 * **price(N)** - 가격
 * **area(S)** - 지역
+<hr>
 
 ## GET
 
 ### 상품관리
-<hr>
 
 ### /api/prduct/{seller} 판매자ID별로 상품 정렬(로그인 시)
 ### /api/prduct/{category}/{sub_category} 카테고리별 정렬
-
-### 주문관리
 <hr>
+### 주문관리
 
 ### /api/ticket/{seller}
 ### /api/ticket/{status}
 ### /api/ticket/{user} 
-
+<hr>
 
 ### 리뷰관리
 
