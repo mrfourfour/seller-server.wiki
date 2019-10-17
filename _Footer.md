@@ -20,14 +20,15 @@
 ## GET
 
 > ### 상품관리
-
-### `/api/prduct/{seller}` - 판매자ID별로 상품 정렬(로그인 시)
-### `/api/prduct/{category}/{sub_category}` - 카테고리별 정렬
+ex) LSI('seller_index')-> Query('seller_id =: seller") 
+### `/api/prduct ` - 해당 판매자 상품 출력 (로그인 시)
+### `/api/prduct/{category}` - 카테고리별 정렬(GSI , LSI)
 <hr>
 
 > ### 주문관리
 
-### /api/ticket/{seller} 
+### `/api/ticket/{product_id}`  - 해당 판매자에게 들어온 주문만 출력(상품별로)
+### /api/ticket/
 ### /api/ticket/{status}
 ### /api/ticket/{user} 
 <hr>
