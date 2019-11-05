@@ -3,15 +3,16 @@
 > ### 상품관리
 ### `/api/prduct/save ` - 상품등록
 * **PK(S)** - "Product"
-* **id(S)** - UUID
+* **id(S)** - **UUID (Set Server Side)**
 * **name(S)** - "상품이름"
 * **info(S)** - "상품 설명"
 * **price(N)** - 가격
 * **image(S)** - url
-* **date(S)** - Date()
+* **date(S)** - **LocalDateTime.now() (Set Server Side)**
 * **category(S)** - 대분류
 * **sub-category(S)** - 중분류
-* **reviews(L)** - 리뷰
+* **options(L[M])** - 옵션(**id**, 수량 , 시작일시 등) **(Set Server Side)**
+* **reviews(L[M])** - 리뷰(평점, 유저ID) **(Set Server Side)**
 * **seller_id(S)** - 판매자ID
 * **price(N)** - 가격
 * **area(S)** - 지역
