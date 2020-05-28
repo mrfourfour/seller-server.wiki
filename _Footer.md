@@ -28,7 +28,7 @@
 > ### 상품관리
 ex) LSI('seller_index')-> Query('seller_id =: seller") 
 ### `/api/prduct ` - 해당 판매자 상품 출력 (로그인 시)
-### `/api/prduct/{category}` - 카테고리별 정렬(GSI , LSI)
+### `/api/prduct/category/{category}` - 카테고리별 정렬(GSI , LSI)
 <hr>
 
 > ### 주문관리
